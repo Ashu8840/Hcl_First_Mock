@@ -1,0 +1,1 @@
+var t = typeof(Microsoft.OpenApi.OpenApiSecuritySchemeReference); foreach(var c in t.GetConstructors()) { Console.Write("Ctor("); var ps = c.GetParameters(); Console.Write(string.Join(", ", ps.Select(p => p.ParameterType.Name + " " + p.Name))); Console.WriteLine(")"); } foreach(var m in t.GetProperties()) Console.WriteLine(m.Name + " : " + m.PropertyType.Name);

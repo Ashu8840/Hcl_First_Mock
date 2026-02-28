@@ -136,3 +136,17 @@ C:\Users\Ayush Tripathi\Documents\GitHub\Hcl_First_Mock\Backend\Backend\obj\Debu
 C:\Users\Ayush Tripathi\Documents\GitHub\Hcl_First_Mock\Backend\Backend\obj\Debug\net10.0\Backend.pdb
 C:\Users\Ayush Tripathi\Documents\GitHub\Hcl_First_Mock\Backend\Backend\obj\Debug\net10.0\Backend.genruntimeconfig.cache
 C:\Users\Ayush Tripathi\Documents\GitHub\Hcl_First_Mock\Backend\Backend\obj\Debug\net10.0\ref\Backend.dll
+C:\Users\Ayush Tripathi\Documents\GitHub\Hcl_First_Mock\Backend\Backend\obj\Debug\net10.0\Backend.sourcelink.json
+C:\Users\Ayush Tripathi\Documents\GitHub\Hcl_First_Mock\Backend\Backend\bin\Debug\net10.0\BCrypt.Net-Next.dll
+C:\Users\Ayush Tripathi\Documents\GitHub\Hcl_First_Mock\Backend\Backend\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Ayush Tripathi\Documents\GitHub\Hcl_First_Mock\Backend\Backend\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Ayush Tripathi\Documents\GitHub\Hcl_First_Mock\Backend\Backend\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Ayush Tripathi\Documents\GitHub\Hcl_First_Mock\Backend\Backend\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Ayush Tripathi\Documents\GitHub\Hcl_First_Mock\Backend\Backend\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Ayush Tripathi\Documents\GitHub\Hcl_First_Mock\Backend\Backend\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Ayush Tripathi\Documents\GitHub\Hcl_First_Mock\Backend\Backend\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Ayush Tripathi\Documents\GitHub\Hcl_First_Mock\Backend\Backend\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Ayush Tripathi\Documents\GitHub\Hcl_First_Mock\Backend\Backend\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Ayush Tripathi\Documents\GitHub\Hcl_First_Mock\Backend\Backend\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Ayush Tripathi\Documents\GitHub\Hcl_First_Mock\Backend\Backend\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Ayush Tripathi\Documents\GitHub\Hcl_First_Mock\Backend\Backend\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

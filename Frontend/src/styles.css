@@ -1,0 +1,296 @@
+/* ============================================
+   GLOBAL STYLES — Job Portal
+   Design: No gradients, light colors, square UI
+   ============================================ */
+
+/* --- Reset & Base --- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background: #f8f9fa;
+  color: #222;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* --- Typography --- */
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-weight: 700;
+  line-height: 1.2;
+  color: #1a1a2e;
+}
+p {
+  color: #555;
+}
+
+/* --- Layout Utilities --- */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+.page-wrapper {
+  background: #f8f9fa;
+  min-height: calc(100vh - 64px);
+  padding: 40px 24px;
+}
+
+/* --- Card --- */
+.card {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  padding: 28px;
+}
+
+/* --- Buttons --- */
+.btn {
+  display: inline-block;
+  padding: 11px 24px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+  border-radius: 0;
+  transition:
+    background 0.15s,
+    color 0.15s;
+}
+.btn-primary {
+  background: #1a1a2e;
+  color: #fff;
+}
+.btn-primary:hover {
+  background: #2c2c54;
+}
+.btn-secondary {
+  background: #fff;
+  color: #1a1a2e;
+  border: 1px solid #1a1a2e;
+}
+.btn-secondary:hover {
+  background: #f0f0f0;
+}
+.btn-danger {
+  background: #c0392b;
+  color: #fff;
+}
+.btn-danger:hover {
+  background: #a93226;
+}
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* --- Form Controls --- */
+.form-group {
+  margin-bottom: 20px;
+}
+.form-group label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #555;
+  margin-bottom: 6px;
+}
+.form-control {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  outline: none;
+  border-radius: 0;
+  background: #fff;
+  transition: border-color 0.15s;
+}
+.form-control:focus {
+  border-color: #1a1a2e;
+}
+.form-control.is-invalid {
+  border-color: #e74c3c;
+}
+
+/* --- Badges --- */
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+.badge-pending {
+  background: #fef9e7;
+  color: #b7770d;
+  border: 1px solid #f0d060;
+}
+.badge-accepted {
+  background: #f0fff4;
+  color: #1e8449;
+  border: 1px solid #a9dfbf;
+}
+.badge-rejected {
+  background: #fff0f0;
+  color: #c0392b;
+  border: 1px solid #f5b7b1;
+}
+.badge-shortlisted {
+  background: #eaf4fd;
+  color: #2471a3;
+  border: 1px solid #aed6f1;
+}
+.badge-active {
+  background: #f0fff4;
+  color: #1e8449;
+  border: 1px solid #a9dfbf;
+}
+.badge-inactive {
+  background: #f5f5f5;
+  color: #888;
+  border: 1px solid #ddd;
+}
+
+/* --- Tables --- */
+.table-wrapper {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+thead {
+  background: #1a1a2e;
+}
+thead th {
+  padding: 14px 16px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #e0e0e0;
+}
+tbody td {
+  padding: 13px 16px;
+  font-size: 14px;
+  color: #444;
+  border-bottom: 1px solid #f5f5f5;
+}
+tbody tr:last-child td {
+  border-bottom: none;
+}
+tbody tr:hover td {
+  background: #fafafa;
+}
+
+/* --- Alerts --- */
+.alert {
+  padding: 12px 16px;
+  font-size: 14px;
+  margin-bottom: 16px;
+  border: 1px solid;
+}
+.alert-success {
+  background: #f0fff4;
+  border-color: #1e8449;
+  color: #1e8449;
+}
+.alert-error {
+  background: #fff0f0;
+  border-color: #e74c3c;
+  color: #c0392b;
+}
+.alert-info {
+  background: #eaf4fd;
+  border-color: #2471a3;
+  color: #2471a3;
+}
+
+/* --- Stats Grid --- */
+.stats-grid {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+.stat-card {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  padding: 24px;
+}
+.stat-num {
+  font-size: 36px;
+  font-weight: 800;
+  color: #1a1a2e;
+}
+.stat-label {
+  font-size: 13px;
+  color: #888;
+  margin-top: 4px;
+}
+
+/* --- Scrollbar (Webkit) --- */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f0f0f0;
+}
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #aaa;
+}
+
+/* --- Loading / Empty States --- */
+.loading-state,
+.empty-state {
+  text-align: center;
+  padding: 80px 24px;
+  color: #aaa;
+  font-size: 15px;
+}
+
+/* --- Responsive Helpers --- */
+@media (max-width: 768px) {
+  .page-wrapper {
+    padding: 24px 16px;
+  }
+  .container {
+    padding: 0 16px;
+  }
+}
